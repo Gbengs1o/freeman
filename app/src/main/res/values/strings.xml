@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Freeman</string>
+    <string name="accessibility_service_label">Freeman Content Blocker</string>
+    <string name="accessibility_service_description">Blocks access to adult content and monitors device usage to enforce the lock period.</string>
+    <string name="device_admin_label">Freeman Administrator</string>
+    <string name="device_admin_description">Prevents uninstallation during the active lock period.</string>
+</resources>
